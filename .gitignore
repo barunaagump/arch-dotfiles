@@ -1,0 +1,25 @@
+# Shell history and sensitive data
+.zsh_history*
+.bash_history
+*.history
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Caches and temporary files
+.cache/
+*.cache
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*~
+
+# Nested Git repositories
+**/.git/
+
+# Machine-specific files
+.config/mango/current-wallpaper

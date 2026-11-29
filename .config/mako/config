@@ -1,0 +1,38 @@
+# Catppuccin Mocha - Mako
+
+# Font
+font=Tiny5 Mono 11
+
+# Colors
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#89dceb
+progress-color=over #89b4fa
+
+# Appearance
+border-size=2
+border-radius=10
+padding=12
+margin=12
+
+# Dimensions
+width=360
+height=120
+max-visible=5
+
+# Behavior
+default-timeout=5000
+ignore-timeout=0
+
+# Urgency styles
+[urgency=low]
+border-color=#585b70
+text-color=#a6adc8
+
+[urgency=normal]
+border-color=#89dceb
+
+[urgency=critical]
+border-color=#f38ba8
+text-color=#f38ba8
+default-timeout=0
